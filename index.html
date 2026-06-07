@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCS Passage Recall Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>TCS Passage Recall Practice</h1>
+
+    <h3 id="category"></h3>
+
+    <h2 id="timer">Click Start Test</h2>
+
+    <div id="passageBox">
+        Click "Start Test" to begin.
+    </div>
+
+    <textarea
+        id="answerBox"
+        placeholder="Rewrite the paragraph here..."
+        style="display:none;">
+    </textarea>
+
+    <div class="buttons">
+
+        <button onclick="startTest()">
+            Start Test
+        </button>
+
+        <button
+            id="submitBtn"
+            onclick="evaluate()"
+            style="display:none;">
+            Submit
+        </button>
+
+        <button onclick="startTest()">
+            Next Passage
+        </button>
+
+    </div>
+
+    <div id="result"></div>
+
+    <div id="stats"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
